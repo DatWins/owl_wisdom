@@ -4,6 +4,11 @@ title: The Watcher
 theme: PaperMod
 
 enableInlineShortcodes: true
+
+markup:
+  goldmark:
+    renderer:
+      unsafe: true
 enableRobotsTXT: true
 googleAnalytics: UA-63248109-4
 
