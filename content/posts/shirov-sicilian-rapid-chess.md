@@ -6,8 +6,9 @@ categories: ["blog"]
 showToc: false
 ---
 
-**Channel:** Rapid Chess Championship  
-**Video:** [Watch on YouTube](https://www.youtube.com/watch?v=zsltG5wEFww)
+**Channel:** Rapid Chess Championship
+
+[![Watch on YouTube](https://img.youtube.com/vi/zsltG5wEFww/maxresdefault.jpg)](https://www.youtube.com/watch?v=zsltG5wEFww)
 
 ---
 

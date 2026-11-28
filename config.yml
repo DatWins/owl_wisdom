@@ -53,8 +53,8 @@ params:
     imageHeight: 240 # custom size
 
     buttons:
-      - { name: Blog, url: "/posts" }
-      - { name: About, url: "/about" }
+      - { name: Blog, url: "/owl_wisdom/posts/" }
+      - { name: About, url: "/owl_wisdom/about/" }
       
   taxonomies:
   category: categories
