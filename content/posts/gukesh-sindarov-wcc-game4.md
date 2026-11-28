@@ -1,9 +1,9 @@
 ---
 title: "Gukesh vs Sindarov – WCC 2026 Game 4 (Draw)"
 date: 2026-11-28
-tags: ["youtube", "world-championship", "petrov", "gukesh", "sindarov"]
-categories: ["blog"]
-showToc: false
+tags: ["petrov", "gukesh", "sindarov"]
+categories: ["world-championship"]
+showToc: true
 ---
 
 **Channel:** Rapid Chess Championship  
