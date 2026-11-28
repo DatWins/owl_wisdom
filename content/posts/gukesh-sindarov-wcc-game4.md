@@ -11,8 +11,6 @@ showToc: false
 
 [![Watch on YouTube](https://img.youtube.com/vi/WoJnvy3S_KI/maxresdefault.jpg)](https://www.youtube.com/watch?v=WoJnvy3S_KI)
 
-[View on Lichess](https://lichess.org/broadcast/fide-world-chess-championship-2026/game-4/wIwJtPqz)
-
 ---
 
 Gukesh (White, 2710) plays against Sindarov (Black, 2782) in the fourth game of the 2026 World Chess Championship. The game ends in a draw by repetition after a sharp tactical sequence in the endgame.
@@ -49,3 +47,7 @@ White wins the c7 pawn and launches queen checks: `30. Qc8+ Kf7 31. Qb7+ Kf8 32.
 
 **Full game:**  
 `1. e4 e5 2. Nf3 Nf6 3. d4 Nxe4 4. dxe5 d5 5. Be2 Nc6 6. O-O a6 7. Nc3 Be6 8. Be3 Be7 9. Qb1 Nxc3 10. bxc3 Qc8 11. a4 b6 12. h3 O-O 13. Re1 f6 14. exf6 Bxf6 15. Nd4 Nxd4 16. Bxd4 Qd7 17. a5 b5 18. Qb4 Bf5 19. Bf3 Bxd4 20. cxd4 Rae8 21. Rxe8 Rxe8 22. Re1 Rxe1+ 23. Qxe1 Bxc2 24. Bxd5+ Kf8 25. Qb4+ Qe7 26. Qc3 Be4 27. Bxe4 Qxe4 28. Qxc7 Qxd4 29. g3 Qf6 30. Qc8+ Kf7 31. Qb7+ Kf8 32. Qc8+ Kf7 33. Qb7+ Kf8 34. Qc8+ ½–½`
+
+[View on Lichess](https://lichess.org/broadcast/fide-world-chess-championship-2026/game-4/wIwJtPqz)
+
+
