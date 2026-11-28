@@ -79,7 +79,7 @@ menu:
       weight: 10
     - identifier: checklist
       name: checklist
-      url: /owl_wisdom/checklist/
+      url: /checklist/
       weight: 15
     - identifier: tags
       name: tags
