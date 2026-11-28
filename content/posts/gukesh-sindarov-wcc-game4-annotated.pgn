@@ -1,0 +1,79 @@
+[Event "FIDE World Chess Championship Match"]
+[Site "Geneva, Switzerland"]
+[Date "2026.11.11"]
+[Round "4.1"]
+[White "Gukesh D"]
+[Black "Sindarov, Javokhir"]
+[Result "1/2-1/2"]
+[WhiteElo "2710"]
+[BlackElo "2782"]
+[ECO "C43"]
+[Opening "Petrov's Defense: Modern Attack"]
+
+1. e4 { Game 4 of the Salesforce FIDE Championship match, Geneva. The match is tied 2-2 and tension is growing. This is the very first time in the match that Gukesh played e4 — so he had no information yet about what Sindarov had prepared. }
+1... e5 { e5 was no surprise — widely expected. }
+2. Nf3 { [%clk 1:59:45] }
+2... Nf6 { The big surprise. If asked beforehand, the Ruy Lopez with Nc6 would have been the prediction — Sindarov has played many Bc5 lines with great success. But this is a World Championship match and he came up with the Petrov. Vishy Anand faced the Petrov against Kramnik at Brissago 2004 and knows how unpleasant it is to face in a World Championship. }
+3. d4 { Gukesh opts for the Modern Attack. }
+3... Nxe4
+4. dxe5 { [%clk 1:57:37] }
+4... d5
+5. Be2 { An innocent-looking but very rare move — a deliberate surprise. The idea: if Sindarov is ready for the Petrov, he has prepared all the critical main lines. Be2 sidesteps that preparation. It immediately worked — Sindarov spent a lot of time here. The psychological effect is powerful: your opponent knows a big team with computers worked on Be2, so you try to guess what they prepared. }
+5... Nc6 { Already a small surprise. The more natural Be7 followed by castles was expected. Anish Giri in the broadcast also highlighted that O-O O-O was the most natural continuation. Sindarov was thinking about the idea of White going c4 — after d4 Qc2, Black has a comfortable reply with Bf5, Rd1, Qc8 and after Qxc4 Black has the c5 break. But once the knight is committed to c6 those rules change. }
+6. O-O { [%clk 1:57:20] }
+6... a6 { A mysterious move — not one you'd name in four guesses. It was an engine suggestion (around the 4th line) but Team Gukesh had anticipated it. Sindarov revealed at the press conference that his idea with a6 was to prevent White from playing c4. After c4 though, the computer says Black is better anyway — so c4 wasn't what Team Gukesh had prepared. }
+7. Nc3 { Putting pressure on the d5 pawn. }
+7... Be6
+8. Be3 { Preparation. There was another idea: Bf4, Be7 with Qc1, O-O, Rd1, Nxc3, bxc3 giving interesting possibilities. But Team Gukesh had found something sensational. Gukesh said afterwards: "There is no way I'm not going to try it." }
+8... Be7
+9. Qb1 { The absolutely stunning move. Completely unexpected — the queen steps from d1 to b1 for no obvious reason. The point: Gukesh wants to play Rd1, put pressure on the queen on d8, and force Black to capture on c3, getting the Nxc3 bxc3 pawn structure. If Black feels that and thinks "I'll castle first, then when Rd1 comes I'll take and get a better version" — they fall into a spectacular trap: Nxd5! A piece sacrifice with no immediate support, but the queen suddenly attacks the knight. After Qxd5, c4 and there is no good square for the queen. After Bxd5, c4 wins back material with a large advantage. This idea had never been seen before — none of the commentators had spotted it without an engine. }
+9... Nxc3 { The correct reaction. Sindarov sensed the Nxd5 threat after a couple of minutes — you could see the change in his body language. He took on c3 rather than castle into the trap. }
+10. bxc3
+10... Qc8 { A multi-purpose move. It protects the b7 pawn, guards the a6 pawn, and in certain positions supports the typical Bf5 idea. }
+11. a4 { The critical question here was whether to play the principled Nd4 immediately with the idea of f4 and pressure. After Nd4, if Black plays simply: Nxd4 cxd4 O-O, White has ideas with c3 and f4-f5. But after b5, c3 and Bf5 is no longer possible — key detail. The most critical test was Nxe5 when fantastic tactical lines arise after Nxe6 fxe6, Bd4 — where the natural Bf6 actually loses to Re1 O-O Bxe5! Bxe5 Bg4 forking rook and bishop, then Bxc6 forking king and queen. Gukesh chose the safer a4. }
+11... b6 { Clever. Sindarov didn't want the a5 pawn weakness on b7 for a long time. Also now Nd4 is met by Nxe5, Nxe6, Qxe6 and the b7 pawn is not hanging. }
+12. h3 { White has slowed down — not much else to do. }
+12... O-O
+13. Re1 { A critical strategic position. Black has two ways: f6 as played (clarifying) or Bf5 (more ambitious, keeping tension). Sindarov chose f6 because he wanted to clarify — Bf5 keeps things too complex. }
+13... f6
+14. exf6 { [%clk 1:05:42] }
+14... Bxf6
+15. Nd4 { [%clk 0:58:42] }
+15... Nxd4 { Very important that White recaptures with the bishop. Cxd4 gives Black great attacking chances and strategic pressure. }
+16. Bxd4 { The safe and correct recapture. }
+16... Qd7 { Connecting the rooks. }
+17. a5 { Came as a surprise to the commentators. Anish Giri in the studio highlighted the constant pressure on the a6 pawn with the bishop on e2. But White doesn't have a great follow-up — Gukesh judged that a5 b5 Qb4 gives him the initiative. The position is heating up with many nuances. }
+17... b5
+18. Qb4 { [%clk 0:48:06] }
+18... Bf5 { Advocated by the commentators; Sindarov calculated all the correct moves and justified it. }
+19. Bf3 { If White takes on f6 first: Rxf6 Bf3, Black has Qd6 stabilizing everything — White achieves nothing. Bf3 is the main move. }
+19... Bxd4 { [%clk 0:28:45] }
+20. cxd4
+20... Rae8 { Super important — the justification for taking on d4. Black cannot play Rae8 first (fighting for e5) because after Bxf6 he'd have to take gxf6 leaving a very shaky position. So Bxd4 allowing White the cxd4 structure was the right way. }
+21. Rxe8 { A counterintuitive but excellent idea spotted by commentator Peter Svidler: by trading rooks you pose Black unexpected coordination problems. The key is that if the h7 pawn were on h6, Black would have zero problems. But with it on h7, there are tricky issues. }
+21... Rxe8
+22. Re1
+22... Rxe1+
+23. Qxe1
+23... Bxc2 { Sindarov had already anticipated all the consequences when he played Bf5 two moves ago. He took in just 30 seconds. }
+24. Bxd5+ { The tactical justification — if Qxd5 then Qe8# is checkmate. }
+24... Kf8 { The correct reply. King F8 avoids the checkmate idea. Gukesh had also considered Bg4 as very dangerous — the lines show how much both players had to calculate: Qc6 is strictly the only move, then Qe7 with mating ideas. But Sindarov immediately showed at the press conference he had Bf5! — after Bxf5, Qc1+ Kh2 Qf4 gives perpetual check. Black doesn't even need to recapture the bishop. A stunning resource. }
+25. Qb4+
+25... Qe7
+26. Qc3
+26... Be4 { The final critical moment. Black centralizes the bishop and based on a tactical possibility is not risking at all. One idea was Ba2 with Qbc Qg8 trying to attack — but Gukesh himself said he was not seriously considering it. The human feeling: if the black king reaches the queenside then only White is risking. Both players confirmed this at the press conference. }
+27. Bxe4
+27... Qxe4
+28. Qxc7
+28... Qxd4 { If White tries to win with Qxa6: Qd1+ Kh2 Qd6! — trading queens while pawn down, and after Qxd6 Kxd6 the black king stops the a-pawn while nothing stops the b-pawn. Black wins. Gukesh had seen this and given up on creating pressure. }
+29. g3 { Professional. Creates luft for the king, accepts the draw. }
+29... Qf6
+30. Qc8+ { [%clk 0:07:16] }
+30... Kf7
+31. Qb7+
+31... Kf8
+32. Qc8+
+32... Kf7
+33. Qb7+
+33... Kf8
+34. Qc8+ { Draw by repetition. Both players and commentators could already sense it in the air. Another perfect game — played at an incredibly high level. The match remains tied 2-2. } 1/2-1/2
