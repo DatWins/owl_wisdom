@@ -35,12 +35,14 @@ params:
   ShowPostNavLinks: true
   defaultTheme: auto
   disableThemeToggle: false
-  ShowShareButtons: true
+  ShowShareButtons: false
+  ShowTags: true
+  ShowCategories: true
   ShowReadingTime:
     true
     # disableSpecial1stPost: true
   displayFullLangName: true
-  comments: true
+  comments: false
   images: ["profile.webp"]
 
   profileMode:
