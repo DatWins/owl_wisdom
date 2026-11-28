@@ -3,7 +3,7 @@ title: "Shirov Crushes White in a Wild Sicilian Scheveningen"
 date: 2026-11-28
 tags: ["youtube", "sicilian", "opening", "attack", "shirov"]
 categories: ["opening"]
-showToc: false
+showToc: true
 ---
 
 **Channel:** Rapid Chess Championship
