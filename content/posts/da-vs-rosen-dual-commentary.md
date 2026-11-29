@@ -60,4 +60,10 @@ Rosen's king walks into the open with King E3. DA plays F5, opens another front,
 
 ---
 
-**Result:** 0–1 (Black wins by checkmate)
+**Result:** 0–1 (Black wins by checkmate, move 29)  
+**Opening:** King's Indian / London System
+
+---
+
+**Full game:**  
+`1. d4 Nf6 2. Bf4 Nc6 3. Nf3 d6 4. Nc3 g6 5. Qd2 Bg7 6. Bh6 Bxh6 7. Qxh6 d5 8. h3 Bf5 9. O-O-O Nb4 10. Rd2 Ne4 11. Nxe4 dxe4 12. Qg7 Rf8 13. a3 exf3 14. axb4 Qd5 15. gxf3 Qa2 16. Rd1 Qa1+ 17. Kd2 Qxb2 18. e4 O-O-O 19. Bd3 Be6 20. Ke3 f5 21. Ra1 fxe4 22. fxe4 Rf6 23. f3 Qxd4+ 24. Ke2 Bc4 25. Rhd1 Qe5 26. Ra5 Qh2+ 27. Ke3 Qf4+ 28. Ke2 Qxf3+ 29. Ke1 Qf2# 0-1`
