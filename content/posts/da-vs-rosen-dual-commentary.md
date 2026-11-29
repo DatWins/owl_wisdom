@@ -1,5 +1,5 @@
 ---
-title: "DA vs Eric Rosen – Dual Commentary 10-Minute Game"
+title: "Naroditsky vs Rosen – Dual Commentary 10-Minute Game"
 date: 2026-11-28
 tags: ["youtube", "commentary", "middlegame", "tactics", "endgame"]
 categories: ["blog"]
