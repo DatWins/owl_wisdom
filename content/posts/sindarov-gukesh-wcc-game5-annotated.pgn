@@ -1,0 +1,105 @@
+[Event "FIDE World Chess Championship Match"]
+[Site "Geneva, Switzerland"]
+[Date "2026.11.29"]
+[Round "5.1"]
+[White "Sindarov, Javokhir"]
+[Black "Gukesh D"]
+[Result "1-0"]
+[WhiteElo "2782"]
+[BlackElo "2710"]
+[ECO "A05"]
+[Opening "Reti / King's Indian Attack"]
+
+1. Nf3 { The first Nf3 of the match — Sindarov goes for the Reti. }
+1... d5 { Gukesh spends about 10 minutes deciding on his setup, reflecting on his preparation before settling on d5. }
+2. g3
+2... Nf6
+3. Bg2
+3... c5
+4. O-O
+4... g6
+5. d3
+5... Bg7
+6. Nbd2
+6... O-O
+7. e4 { White has set up the King's Indian Attack structure — flexible moves playable against most Black setups. }
+7... Nc6
+8. c3 { A nice restrictor for the queen knight and king bishop. }
+8... dxe4 { Black captures, opening the d-file. Neither queen is particularly happy about the open file. }
+9. dxe4
+9... Qc7
+10. Qe2 { Queen watches over e4, freeing the knight to go elsewhere. }
+10... Rd8 { Gukesh spends 26 minutes choosing Rd8, occupying the open file. One idea was to prevent e5, another was to control e5 with pieces. }
+11. Nc4
+11... b5 { Move 11 — a new position reached. The computer points to Be6 as a top move here to question the knight. }
+12. Bf4 { White meets b5 with Bf4, playing toward e3. }
+12... Qb7 { Only move — if e5, White captures with the c-knight. }
+13. e5 { White advances the e-pawn, gaining space. Gukesh spends another half hour on his reply. }
+13... Nd5 { A good defensive move. The computer suggests capturing the knight and meeting pawn takes knight with pawn takes pawn, limiting the dark-square bishop — evaluation around +2. But Sindarov doesn't go that route. }
+14. Ne3 { Supporting the e5 pawn. }
+14... Be6 { More development, support for the knight. The computer says if White captures the dark-square bishop now, White is winning. The unopposed bishop creates a strong construction. }
+15. Rfd1 { White occupies the open d-file with the king rook; the queen rook may have responsibilities elsewhere. The computer liked h4 here with a knight exchange — but no h-pawn launch yet. }
+15... Nxf4 { Timing matters here! One move earlier — with the rook still on f1 — this would have been a losing move. Now, with Be6 and Rfd1 included, it is correct. If instead Black targets the f4 pawn with Nh4, White has the idea Bxf, Qf3 — a double attack with no way out. }
+16. gxf4
+16... Bh6 { Black works out of the pin, clearing the diagonal. }
+17. Ng5
+17... Bxg5 { The pressure on f4 is blocked by Ng5. Black exchanges. }
+18. fxg5
+18... Qb6 { Black has a couple of pieces to clear before the knight is free. }
+19. h4 { The h-pawn begins its journey. }
+19... c4
+20. Nd5
+20... Bxd5
+21. Bxd5
+21... e6 { An important move. If Black tries to unpin without e6 first, White gets to play e6 and breaks down the light squares on Black's kingside. So e6 is essential — stay strong on the light squares. }
+22. Bg2
+22... Qc5 { Some coordination on e5. }
+23. h5 { The pin remains. The h-pawn storms forward. }
+23... Rac8 { Black unpins the knight. Worth considering the exchange sacrifice here — White's king has drifted and there is a jumpy knight. The computer calls it around +0.5 for White. }
+24. Bxc6 { Only after Black spent tempi clearing the diagonal. }
+24... Qxc6
+25. h6 { The invasive pawn arrives. One day if this pawn is collected, a very dangerous passed h-pawn would emerge. }
+25... Kf8 { The king has no business staying on the kingside — time to move over. }
+26. Kh2
+26... Ke8
+27. Qe3 { The a6 pawn is under fire. }
+27... a6
+28. Kg3
+28... Rd5 { Black tries to trade rooks. }
+29. Rxd5
+29... Qxd5
+30. a4 { The a-file is ready to open. Black controls the d-file — White needs to activate the rook. Rd8 follows. }
+30... Rd8 { Position remains level here. }
+31. f3
+31... Qd2 { THE CRITICAL BLUNDER. Black is now lost. The correct path was to take on a4 and play a5 — keeping the queen active on the queenside, defending the b-pawn, and maintaining control of the d-file. Instead Qd2 welcomes the queen exchange, handing White a winning rook and pawn ending. The h6 pawn becomes immediately decisive. }
+32. Qxd2
+32... Rxd2
+33. axb5
+33... axb5
+34. Ra8+ { The rook becomes very active immediately. }
+34... Ke7
+35. Rh8 { Why doesn't Black block with the rook? Because Ra5 would apply pressure to the b-pawn. If White exchanged rooks, it would be a drawn king and pawn ending — the king just bounces back. }
+35... Rd8 { Black gives up the h-pawn and tries to keep the rook active on the back rank. }
+36. Rxh7
+36... Rb8 { Passive — staying on the back rank defending the pawn. The king can't move: going back runs into a check and rook exchange, then the b-pawn falls. }
+37. f4
+37... Rd8 { Black just patrols the back rank. }
+38. Rg7
+38... Kf8 { If not Kf8, then h7 and Rg8 would follow — a winning king and pawn ending by tempo. }
+39. f5 { The breakthrough begins. }
+39... gxf5
+40. g6 { One more move to meet time control. }
+40... fxg6 { Not exf — that would allow e6 and a winning queen ending. }
+41. Rxg6
+41... Kf7
+42. Rf6+ { White picks up the g-pawn cleanly rather than advancing the king. }
+42... Kg8
+43. Rxe6
+43... Rd2 { Rook to the seventh rank — but too late. }
+44. Re7
+44... Rxb2
+45. e6
+45... Re2
+46. Rg7+
+46... Kh8
+47. e7 { Black resigned. If b4, White plays a check, promotes, and is just in time to prevent Black from successfully queening. A model rook endgame conversion. The first win of the match — Sindarov leads 3-2. Move 31, Qd2, was the unforced error that handed White the game. } 1-0
