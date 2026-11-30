@@ -1,0 +1,34 @@
+[Event "WCC 2026 Game 6"]
+[Site "?"]
+[Date "2026.11.30"]
+[White "Gukesh D"]
+[Black "Sindarov, Javokhir"]
+[Result "0-1"]
+[Opening "Sicilian Defense"]
+
+1. e4 { Gukesh plays e4 — contrary to Jerry's prediction of d4. His secondary thought was that Gukesh's preparation might be centered around e4. }
+1... c5 { Sindarov plays the Sicilian. This echoes the 2012 World Championship where Gelfond played the Sicilian after winning Game 7, feeling Anand was vulnerable — the same psychological idea: press after a loss. }
+2. Nf3 g6 { C5 and G6 — the system Hikaru Nakamura prepared for the 2024 Candidates. Hikaru actually had this against Gukesh in that tournament; the game was drawn. }
+3. d4 cxd4 4. Qxd4 Nf6 5. e5 Nc6 6. Qa4 Nd5 7. Bd2 { Gukesh avoids theory with Bd2 — an original move attempting to confuse Sindarov. Jerry does not like this move because Black's responses are too easy to find. Normal here would be Qe4 or Qb3, with hundreds of games each. }
+7... Bg7 { Natural development — bishop out, intending to castle, also eyeing the center pawn. }
+8. Nc3 Nb6 9. Qf4 O-O 10. O-O-O f6 { Up to this point all of Sindarov's moves are easy and straightforward, whether prepared or not. }
+11. exf6 Rxf6 12. Qg3 { White tries to stay active with the queen. }
+12... d5 { THE KEY MOVE. Gukesh's team hoped Sindarov would play d6 — the natural dragon setup — where after h4, Bf5, h5 White wins convincingly (Alvar Alonso game, 2025). But d5 is the right move: Black can develop the bishop to any square and bring the rook to the c-file. Black's attack is now more concrete than White's kingside push, which must be timed perfectly. }
+13. Be3 Rxf3 { THE ROOK SACRIFICE. Sindarov sacs the exchange. The rook goes for the bishop, leaving Black with two active pieces and clear attacking motifs on the c-file. White gets a rook for a bishop but his h1 rook is completely out of the game. }
+14. Qxf3 { Gukesh takes with the queen, keeping his pawn structure intact. Pawn takes would have been computer-best but impossible for a human: the resulting lines with Na4, Nd3, bishop-fork threats are uncalculable. After pawn takes, the knight jumps to a4 looking horrifyingly scary, and bishop f5 creates a family fork threat. White can't see to the end so he takes with the queen. }
+14... d4 { Immediate central pawn push — hitting the knight and bishop, accelerating development. }
+15. Ne4 Be6 { Best move according to Jerry. Sindarov plays it. }
+16. Bf4 { White develops. Queen d5 was also natural but would give back some advantage after the bishop moves. }
+16... Bd5 { A big mistake from Sindarov according to Jerry. Rook to c8 made much more sense, with the idea of Nb4 and Na4 putting immediate pressure on the queenside. After Bd5 and a3 stopping the knight, White gets time to regroup. }
+17. a3 { Stopping the knight from jumping — White gets some breathing room. With perfect play Gukesh is now completely fine, whereas in the lines with Bxa2 or Rc8 he would have been in serious danger. }
+17... Qd7 18. Nc5 Qc8 19. Ne4 { Knight maneuver: Nc5 and back to e4. }
+19... Na5 { Played after an 8-minute think. Inaccurate according to the computer. Black should play Qd7, Nc5 for a draw, or Qe6, Ng5, Qf6, Ne4 for a peaceful result. But Na5 is a natural human move — trying to jump with the knight on the queenside. }
+20. Bd3 Qc6 21. Qe2 { A SEVERE BLUNDER. The only move to maintain balance was rook H to E1. After Rhe1, if knight to a4, White ignores it and plays Qh3 with the idea of Ng5 and attack. The queen on e2 can no longer be an aggressive piece — it has abandoned the queenside. With Qe2 White has no way to get the queen to the edge of the board to create threats. }
+21... Nac4 { Nc4 makes tons of sense — activate the knight, pressure the queenside. Computer prefers Rc8 but Nc4 is very human. }
+22. Rde1 { Probably the last moment where White had some chances. Computer wants b3, takes, Kd2 running the king — but no human would ever play this. }
+22... Rc8 { Black brings the rook to the open file. }
+23. Qg4 { After 10 minutes Gukesh plays the FINAL FATAL BLUNDER. Jerry was screaming for h4 — the best move and an attempt to activate the h1 rook, the only piece not in the game. With h4 White has at least some hope: Rh3 looms, the rook gets into the game, and you at least create some counterplay. With Qg4 the queenside collapses. }
+23... Na4 { The knight jumps in. With the queen no longer guarding c2, it is an unmitigated disaster. }
+24. Re2 Naxb2 { The knight takes the pawn. If b3 there's Nb2; if Ke2, Black takes the pawn and the queenside collapses. The h1 rook has not moved the entire game. }
+25. Bxc4 Qxc4 { With two rooks and a knight for the queen, every road leads to mate. After Qxc4 White faces d3, Nd3, the king is dead. Gukesh resigns. The rook on h1 never moved for the entire game — proving the bishop and two active knights were worth more than the rook in this position. }
+0-1
