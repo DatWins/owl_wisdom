@@ -1,0 +1,38 @@
+.recent-posts {
+    margin: 2rem auto;
+    max-width: 760px;
+    padding: 0 1rem;
+}
+
+.recent-posts h2 {
+    font-size: 1.3rem;
+    font-weight: 600;
+    margin-bottom: 0.75rem;
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 0.4rem;
+}
+
+.recent-posts ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.recent-posts li {
+    padding: 0.4rem 0;
+    font-size: 1rem;
+}
+
+.recent-posts li a {
+    font-weight: 500;
+    text-decoration: none;
+}
+
+.recent-posts li a:hover {
+    text-decoration: underline;
+}
+
+.recent-posts .post-date {
+    color: var(--secondary);
+    font-size: 0.85rem;
+}
