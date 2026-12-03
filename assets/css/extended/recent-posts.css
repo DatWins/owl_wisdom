@@ -1,5 +1,12 @@
+/* Reduce top gap above the owl profile image */
+.profile {
+    padding-top: 0 !important;
+    margin-top: -2rem;
+}
+
+/* Reduce gap between buttons and Recent Posts */
 .recent-posts {
-    margin: 2rem auto;
+    margin: 0.5rem auto 2rem;
     max-width: 760px;
     padding: 0 1rem;
 }
